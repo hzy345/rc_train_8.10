@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/28130/Desktop/rc_train/8.10/queue/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -g -std=gnu11 -o CMakeFiles\\queue_test.dir\\src\\main.c.obj -c C:\\Users\\28130\\Desktop\\rc_train\\8.10\\queue\\src\\main.c",
+  "file": "C:/Users/28130/Desktop/rc_train/8.10/queue/src/main.c",
+  "output": "C:/Users/28130/Desktop/rc_train/8.10/queue/build/CMakeFiles/queue_test.dir/src/main.c.obj"
+},
+{
+  "directory": "C:/Users/28130/Desktop/rc_train/8.10/queue/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -g -std=gnu11 -o CMakeFiles\\queue_test.dir\\src\\queue.c.obj -c C:\\Users\\28130\\Desktop\\rc_train\\8.10\\queue\\src\\queue.c",
+  "file": "C:/Users/28130/Desktop/rc_train/8.10/queue/src/queue.c",
+  "output": "C:/Users/28130/Desktop/rc_train/8.10/queue/build/CMakeFiles/queue_test.dir/src/queue.c.obj"
+}
+]

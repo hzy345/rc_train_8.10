@@ -1,0 +1,3 @@
+C:/Users/28130/Desktop/rc_train/8.10/stack/build/CMakeFiles/stack_test.dir
+C:/Users/28130/Desktop/rc_train/8.10/stack/build/CMakeFiles/edit_cache.dir
+C:/Users/28130/Desktop/rc_train/8.10/stack/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/28130/Desktop/rc_train/8.10/stack/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -g -std=gnu11 -o CMakeFiles\\stack_test.dir\\src\\main.c.obj -c C:\\Users\\28130\\Desktop\\rc_train\\8.10\\stack\\src\\main.c",
+  "file": "C:/Users/28130/Desktop/rc_train/8.10/stack/src/main.c",
+  "output": "C:/Users/28130/Desktop/rc_train/8.10/stack/build/CMakeFiles/stack_test.dir/src/main.c.obj"
+},
+{
+  "directory": "C:/Users/28130/Desktop/rc_train/8.10/stack/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -g -std=gnu11 -o CMakeFiles\\stack_test.dir\\src\\stack.c.obj -c C:\\Users\\28130\\Desktop\\rc_train\\8.10\\stack\\src\\stack.c",
+  "file": "C:/Users/28130/Desktop/rc_train/8.10/stack/src/stack.c",
+  "output": "C:/Users/28130/Desktop/rc_train/8.10/stack/build/CMakeFiles/stack_test.dir/src/stack.c.obj"
+}
+]

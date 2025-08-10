@@ -1,0 +1,15 @@
+# ninja log v7
+2	122400	7765150721166028	CMakeFiles/stack_test.dir/src/main.c.obj	4a263dea2979b021
+4	82561	7765152826353454	CMakeFiles/stack_test.dir/src/main.c.obj	4a263dea2979b021
+4	81689	7765153860267802	CMakeFiles/stack_test.dir/src/main.c.obj	4a263dea2979b021
+855	83783	7765153868773012	CMakeFiles/stack_test.dir/src/stack.c.obj	b46aaeeb9d486f0a
+83783	150288	7765154698050238	stack_test.exe	f54709cfd578c609
+5	2813	7765156688403464	CMakeFiles/stack_test.dir/src/stack.c.obj	b46aaeeb9d486f0a
+2814	55740	7765156716498785	stack_test.exe	f54709cfd578c609
+4	2823	7765158218136045	CMakeFiles/stack_test.dir/src/main.c.obj	4a263dea2979b021
+2825	84494	7765158246345424	stack_test.exe	f54709cfd578c609
+4	2838	7765160797601820	CMakeFiles/stack_test.dir/src/main.c.obj	4a263dea2979b021
+2839	84964	7765160825954881	stack_test.exe	f54709cfd578c609
+5	82089	7765163193586893	CMakeFiles/stack_test.dir/src/main.c.obj	4a263dea2979b021
+868	83635	7765163202201989	CMakeFiles/stack_test.dir/src/stack.c.obj	b46aaeeb9d486f0a
+83636	165753	7765164029888625	stack_test.exe	f54709cfd578c609
