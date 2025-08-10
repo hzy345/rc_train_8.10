@@ -28,7 +28,8 @@ typedef struct {
 ### 适用场景
 - 先进先出（FIFO）数据结构。
 - 适合缓冲区、消息队列等场景。
-
+---
+![alt text](image.png)
 ---
 
 ## 二、顺序栈（Stack）
@@ -59,7 +60,8 @@ typedef struct {
 ### 适用场景
 - 后进先出（LIFO）数据结构。
 - 适合撤销操作、表达式求值、递归模拟等。
-
+---
+![alt text](image-1.png)
 ---
 
 ## 三、比较与总结
